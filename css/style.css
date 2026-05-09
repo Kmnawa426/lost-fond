@@ -1,0 +1,213 @@
+body {
+  min-height: 100vh;
+  background: #fff5f5;
+  color: #2a1111;
+}
+
+.navbar-brand {
+  letter-spacing: 0;
+  color: #b31318;
+}
+
+label {
+  color: #3a1717;
+  font-weight: 700;
+}
+
+textarea.form-control {
+  min-height: 120px;
+}
+
+.item-card {
+  overflow: hidden;
+}
+
+.item-image,
+.detail-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #fff0f0;
+}
+
+.detail-image {
+  max-height: 520px;
+}
+
+.card {
+  border-radius: 8px;
+  border-color: #f2c7c7;
+}
+
+.btn {
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.navbar {
+  border-bottom-color: #f0caca !important;
+}
+
+.btn-primary,
+.btn-success,
+.btn-outline-primary:hover,
+.btn-outline-success:hover,
+.btn-outline-dark:hover,
+.btn-outline-secondary:hover {
+  background: #b31318;
+  border-color: #b31318;
+  color: #fff;
+}
+
+.btn-primary:hover,
+.btn-success:hover {
+  background: #8f0f13;
+  border-color: #8f0f13;
+}
+
+.btn-outline-primary,
+.btn-outline-success,
+.btn-outline-dark,
+.btn-outline-secondary {
+  border-color: #b31318;
+  color: #b31318;
+}
+
+.btn-light {
+  background: #fff;
+  border-color: #fff;
+  color: #b31318;
+}
+
+.btn-light:hover {
+  background: #ffe8e8;
+  border-color: #ffe8e8;
+  color: #8f0f13;
+}
+
+.text-primary,
+.text-success {
+  color: #b31318 !important;
+}
+
+.text-bg-primary,
+.text-bg-success,
+.text-bg-danger,
+.text-bg-warning,
+.text-bg-secondary {
+  background: #b31318 !important;
+  color: #fff !important;
+}
+
+.alert-info,
+.alert-success,
+.alert-warning {
+  background: #fff0f0;
+  border-color: #e7b5b5;
+  color: #721015;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #b31318;
+  box-shadow: 0 0 0 0.25rem rgba(179, 19, 24, 0.16);
+}
+
+.list-group-item {
+  border-color: #f2c7c7;
+}
+
+.role-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.role-options span,
+.role-options a {
+  border: 1px solid #b31318;
+  border-radius: 8px;
+  color: #b31318;
+  font-weight: 700;
+  padding: 8px 12px;
+  text-decoration: none;
+}
+
+.role-options span {
+  background: #b31318;
+  color: #fff;
+}
+
+.site-hero {
+  min-height: calc(100vh - 74px);
+  display: flex;
+  align-items: center;
+}
+
+.campus-hero {
+  background:
+    linear-gradient(90deg, rgba(95, 10, 14, 0.9), rgba(179, 19, 24, 0.35)),
+    url("../assets/college-building.jpg") center / cover no-repeat;
+  border-radius: 8px;
+  color: #fff;
+  min-height: 520px;
+  overflow: hidden;
+  padding: clamp(28px, 6vw, 72px);
+}
+
+.campus-hero .text-muted,
+.login-photo-panel .text-muted {
+  color: rgba(255, 255, 255, 0.78) !important;
+}
+
+.hero-workflow {
+  background: rgba(255, 255, 255, 0.94);
+  color: #2a1111;
+}
+
+.login-shell {
+  min-height: calc(100vh - 73px);
+  display: flex;
+  align-items: center;
+}
+
+.login-photo-panel {
+  background:
+    linear-gradient(180deg, rgba(179, 19, 24, 0.08), rgba(95, 10, 14, 0.88)),
+    url("../assets/college-building.jpg") center / cover no-repeat;
+  border-radius: 8px 0 0 8px;
+  color: #fff;
+  min-height: 560px;
+  padding: 36px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.login-form-panel {
+  border-radius: 0 8px 8px 0;
+  min-height: 560px;
+}
+
+@media (max-width: 576px) {
+  .navbar .container {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .navbar .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 991px) {
+  .login-photo-panel {
+    border-radius: 8px 8px 0 0;
+    min-height: 280px;
+  }
+
+  .login-form-panel {
+    border-radius: 0 0 8px 8px;
+    min-height: auto;
+  }
+}
